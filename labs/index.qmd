@@ -21,7 +21,7 @@ through the labs in order.
 |---|---|
 | [02 · Networks Part 1](lab_02.ipynb) | Basic concepts and micro-level analysis |
 | [03 · Networks Part 2](lab_03.ipynb) | Meso-level analysis |
-| [04 · Networks Part 3](lab_tmp.ipynb) | Macro-level analysis |
+| [04 · Networks Part 3](lab_04.ipynb) | Macro-level analysis |
 
 ## Content analysis
 | Lab | Topic |
