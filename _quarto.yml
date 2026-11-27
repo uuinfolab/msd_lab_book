@@ -53,7 +53,7 @@ website:
 
         - section: "Content"
           contents:
-            - href: labs/lab_tmp.ipynb
+            - href: labs/lab_05.ipynb
               text: "05 · Theory-driven"
             - href: labs/lab_tmp.ipynb
               text: "06 · Data-driven"
