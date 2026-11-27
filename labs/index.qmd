@@ -26,7 +26,7 @@ through the labs in order.
 ## Content analysis
 | Lab | Topic |
 |---|---|
-| [05 · Content Part 1](lab_tmp.ipynb) | Theory-driven text analysis |
+| [05 · Content Part 1](lab_05.ipynb) | Basic concepts |
 | [06 · Content Part 2](lab_tmp.ipynb) | Data-driven text analysis |
 | [07 · Content Part 3](lab_tmp.ipynb) | Social image analysis |
 
