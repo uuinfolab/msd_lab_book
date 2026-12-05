@@ -27,6 +27,6 @@ through the labs in order.
 | Lab | Topic |
 |---|---|
 | [05 · Content Part 1](lab_05.ipynb) | Basic concepts |
-| [06 · Content Part 2](lab_tmp.ipynb) | Data-driven text analysis |
+| [06 · Content Part 2](lab_06.ipynb) | Data-driven text analysis |
 | [07 · Content Part 3](lab_tmp.ipynb) | Social image analysis |
 

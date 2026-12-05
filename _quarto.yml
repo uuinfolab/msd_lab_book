@@ -54,9 +54,9 @@ website:
         - section: "Content"
           contents:
             - href: labs/lab_05.ipynb
-              text: "05 · Theory-driven"
+              text: "05 · Basic concepts"
             - href: labs/lab_tmp.ipynb
-              text: "06 · Data-driven"
+              text: "06 · Data-driven text analysis"
             - href: labs/lab_tmp.ipynb
               text: "07 · Visuals"
               
