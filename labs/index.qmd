@@ -28,5 +28,5 @@ through the labs in order.
 |---|---|
 | [05 · Content Part 1](lab_05.ipynb) | Basic concepts |
 | [06 · Content Part 2](lab_06.ipynb) | Data-driven text analysis |
-| [07 · Content Part 3](lab_tmp.ipynb) | Social image analysis |
+| [07 · Content Part 3](lab_07.ipynb) | Social image analysis |
 

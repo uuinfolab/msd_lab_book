@@ -57,7 +57,7 @@ website:
               text: "05 · Basic concepts"
             - href: labs/lab_tmp.ipynb
               text: "06 · Data-driven text analysis"
-            - href: labs/lab_tmp.ipynb
+            - href: labs/lab_07.ipynb
               text: "07 · Visuals"
               
   search:
